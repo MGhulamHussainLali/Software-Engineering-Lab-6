@@ -24,7 +24,7 @@ public class City implements Comparable<City> {
      * This method returns the city name
      * @return city name
      */
-    String getCityName() {
+    public String getCityName() {
         return this.city;
     }
 
@@ -32,7 +32,7 @@ public class City implements Comparable<City> {
      * This method returns the province name
      * @return province name
      */
-    String getProvinceName() {
+    public String getProvinceName() {
         return this.province;
     }
 
